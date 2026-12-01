@@ -64,7 +64,7 @@ export const projects: Project[] = [
     year: "2026",
     role: "Full-stack development",
     stack: ["Next.js", "TypeScript", "Tailwind CSS", "Framer Motion", "Prisma", "PostgreSQL", "Cloudinary", "lucide-react"],
-    liveUrl: "https://bookexchange.store/",
+    liveUrl: "https://book-exchange-swart-nine.vercel.app/",
     githubUrl: "https://github.com/ayaankhan96438-star/book-exchange",
     challenge:
       "Turn a simple book exchange idea into a clear digital flow without losing the friendly, local character of the project.",
